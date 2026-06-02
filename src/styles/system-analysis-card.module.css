@@ -1,0 +1,50 @@
+.systemAnalysisCard {
+  padding: 1rem;
+  border: 1px solid #eff0f6;
+  border-radius: 20px;
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+
+.iconContainer {
+  width: 3rem;
+  height: 3rem;
+  background: #77c0ff10;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.5rem;
+}
+
+.cardTitle {
+  color: #170f49;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.cardDescription {
+  color: #1e1e1e80;
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 640PX */
+@media screen and (min-width: 640px) {
+  .systemAnalysisCard {
+    padding: 0.75rem 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .iconContainer {
+    margin-right: 1rem;
+  }
+
+  .cardTitle {
+    font-size: 1.25rem;
+  }
+
+  .cardDescription {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,252 @@
+/* Integrated Solutions Section */
+.integrated_solutions_card {
+  padding: 16px;
+  box-shadow: 0px 0px 0px 4px #f3f4f7;
+  box-shadow: 0px 0px 0px 3.5px #f9f9fb;
+  box-shadow: 0px 0px 0px 1px #e4e5e999;
+  box-shadow: 0px 0px 0px 0.5px #e4e5e9;
+
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.feature_title {
+  display: inline-flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #0c3156;
+}
+
+.feature_description {
+  font-size: 14;
+  color: #57606a;
+  margin-bottom: 8px;
+}
+
+.integratedSolutionVideo {
+  position: absolute;
+  top: 15.5%;
+  left: 48.5%;
+  transform: translateX(-50%);
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  width: 56%;
+  height: 84.5%;
+  object-fit: cover;
+}
+
+/* Core Capability Section */
+.core_capability_card {
+  padding: 16px;
+  background: linear-gradient(180deg, #f3f9ff 0%, #ffffff 100%);
+  border: 1px solid #d3d5d8;
+  box-shadow: 0px 22px 17px 0px #00000005;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.core_capability_card_pill_badge {
+  background-color: #ecfdf3;
+  padding: 2px 6px;
+  color: #027a48;
+  font-size: 10;
+  font-weight: 500;
+  border-radius: 16;
+  display: inline-block;
+}
+
+.core_capability_card_title_container {
+  display: flex;
+  gap: 8px;
+  font-size: 16px;
+  color: #0c3156;
+  font-weight: 700;
+}
+
+.core_capability_card_description {
+  font-size: 12px;
+  color: #041527;
+  margin-top: 8px;
+}
+
+.insight_card {
+  padding: 16px;
+  box-shadow: 0px 1px 4px 0px #19213d0f;
+  border: 1px solid var(--Colors-Neutral-300, #f1f2f9);
+  border-radius: 16px;
+  width: 272px;
+}
+
+.insight_card_title {
+  font-size: 16;
+  color: #298885;
+  font-weight: 500;
+}
+
+.insight_card_data {
+  font-size: 48px;
+  color: #0c3156;
+  font-weight: 500;
+  display: inline-flex;
+  gap: 8px;
+}
+
+.insight_card_brick_wall_image {
+  display: none;
+}
+
+/* FAQ Section */
+.faqCardContainer {
+  padding: 16px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  box-shadow: 0px 24.56px 32.74px -14.73px #95959540;
+}
+
+.faqQuestion {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0c3156;
+  cursor: pointer;
+}
+
+.faqCardActionIcon {
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(81.31deg, #0c3156 2.26%, #358e8d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* for Firefox */
+  color: transparent; /* fallback */
+}
+
+.faqAnswer {
+  color: #363049;
+  font-size: 12px;
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 480PX */
+@media screen and (min-width: 480px) {
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 768PX */
+@media screen and (min-width: 768px) {
+  /* System Analysis Section */
+  .systemAnalysisImage {
+    width: 100%;
+  }
+
+  /* Integrated Solutions */
+  .features_grid {
+    margin-bottom: 24px;
+  }
+
+  .feature_title {
+    font-size: 14px;
+  }
+
+  .feature_description {
+    font-size: 12;
+  }
+
+  /* Core Capability Section */
+  .core_capability_card_pill_badge {
+    font-size: 10;
+  }
+
+  .core_capability_card_title_container {
+    font-size: 14px;
+  }
+
+  .core_capability_card_description {
+    font-size: 12px;
+  }
+
+  .insight_card {
+    width: auto;
+  }
+
+  .insight_card_title {
+    font-size: 12;
+  }
+
+  .insight_card_data {
+    font-size: 36px;
+  }
+
+  .insight_card_brick_wall_image {
+    display: block;
+  }
+
+  /* FAQ Section */
+  .faqCardContainer {
+    padding: 20px;
+  }
+
+  .faqQuestion,
+  .faqCardActionIcon {
+    font-size: 18px;
+  }
+
+  .faqAnswer {
+    font-size: 14px;
+  }
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 1024PX */
+@media screen and (min-width: 1024px) {
+  /* Core Capability Section */
+  .core_capability_card {
+    padding: 20px;
+  }
+
+  .core_capability_card_pill_badge {
+    font-size: 10;
+  }
+
+  .core_capability_card_title_container {
+    font-size: 18px;
+  }
+  .core_capability_card_description {
+    font-size: 14px;
+  }
+  .insight_card {
+    padding: 14px 28px;
+  }
+
+  .insight_card_title {
+    font-size: 16;
+  }
+
+  .insight_card_data {
+    font-size: 48px;
+  }
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 1440PX */
+@media screen and (min-width: 1440px) {
+  /* INTEGRATED SOLUTIONS START */
+  .integrated_solutions_card {
+    padding: 40px 40px 0 40px;
+    box-shadow: 0px 0px 0px 4px #f3f4f7;
+    box-shadow: 0px 0px 0px 3.5px #f9f9fb;
+    box-shadow: 0px 0px 0px 1px #e4e5e999;
+    box-shadow: 0px 0px 0px 0.5px #e4e5e9;
+    border-radius: 20px;
+    margin-bottom: 80px;
+  }
+
+  .features_grid {
+    margin-bottom: 80px;
+    gap: 60px;
+  }
+
+  .insight_card {
+    width: 265px;
+    padding: 14px;
+    text-align: center;
+  }
+}

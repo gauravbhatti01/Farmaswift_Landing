@@ -1,0 +1,392 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..900;1,200..900&display=swap");
+@import "tailwindcss";
+
+/* NOTE: MOBILE FIRST APPROACH */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Nunito", sans-serif;
+  letter-spacing: -0.5px;
+}
+
+/* GLOBAL COMPONENTS */
+.background-grid-image {
+  width: 100%;
+  height: auto;
+  z-index: calc(10 * -1);
+  inset: 0;
+  position: absolute;
+}
+
+.primary-button {
+  background: linear-gradient(180deg, #244e6d 0%, #2d7c83 100%);
+  padding: 12px 24px !important;
+  border-radius: 8px;
+  border: 1px solid;
+  border-image-source: linear-gradient(180deg, #244e6d 0%, #2d7c83 100%);
+  color: #fff;
+  font-weight: 600;
+}
+
+.secondary-button {
+  background-color: #0e1320;
+  padding: 12px 24px !important;
+  border-radius: 8px;
+  border: 1px solid;
+  border-image-source: linear-gradient(180deg, #244e6d 0%, #2d7c83 100%);
+  color: #fff;
+  font-weight: 600;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 24px auto 24px;
+}
+
+.grid-main-content-container {
+  justify-items: center;
+}
+
+.home-page-section {
+  margin-top: 48px;
+  text-align: center;
+}
+
+.home-page-section.system-analysis {
+  margin-top: 160px;
+}
+
+.sectionBadge {
+  display: inline-flex;
+  padding: 4px 16px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #026aa2;
+  background-color: #f0f9ff;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.sectionBadge > div {
+  margin-right: 8px;
+  height: 6px;
+  width: 6px;
+
+  border-radius: 100px;
+  background-color: #0ba5ec;
+}
+
+/* Status Badge Component Starts */
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 1rem;
+  font-size: 10px;
+  font-weight: 500;
+  border-radius: 0.5rem;
+}
+
+/* Dot inside badge */
+.statusBadge__dot {
+  margin-right: 0.5rem;
+  height: 5px;
+  width: 5px;
+  border-radius: 100%;
+}
+
+/* Variants */
+.statusBadge.default {
+  color: #026aa2;
+  background-color: #f0f9ff;
+}
+
+.statusBadge__dot.default {
+  background-color: #0ba5ec;
+}
+
+.statusBadge.critical {
+  color: #b42318;
+  background-color: #fef3f2;
+}
+
+.statusBadge__dot.critical {
+  background-color: #f04438;
+}
+
+.statusBadge.high {
+  color: #b54708;
+  background-color: #fffaeb;
+}
+
+.statusBadge__dot.high {
+  background-color: #f79009;
+}
+
+.statusBadge.medium {
+  color: #344054;
+  background-color: #f2f4f7;
+}
+
+.statusBadge__dot.medium {
+  background-color: #667085;
+}
+/* Status badge Component Ends */
+
+.section-title {
+  margin-top: 1rem;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #0c3156;
+  line-height: 3rem;
+}
+
+.section-description {
+  margin-top: 1rem;
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: #1e1e1e;
+}
+
+/* Company Information Footer Component */
+.company-info-footer-container {
+  border-top: 1px solid #d9dbe9;
+  padding-top: 24px;
+}
+
+.company-info-footer-internal-grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  margin: 16px 0px;
+  gap: 16px;
+}
+
+.info-footer-tagline {
+  color: #6f6c90;
+  font-size: 16px;
+  line-height: 24px;
+  margin: 16px 0;
+}
+
+.info-footer-column-title {
+  color: #0c3156;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  margin-bottom: 24px;
+}
+
+.info-footer-list {
+  color: #6f6c90;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.info-footer-list li {
+  margin-bottom: 12px;
+}
+
+/* Tape Banner */
+.tapeBanner {
+  position: absolute;
+  height: 64px;
+  background: linear-gradient(180deg, #244e6d 0%, #2d7c83 100%);
+  padding: 16px !important;
+  width: 100%;
+  font-weight: 500;
+  top: 1200;
+  left: 0;
+  color: #d7ffb1;
+  font-size: 1.25rem;
+  line-height: 120%;
+  letter-spacing: 2px;
+  overflow-x: hidden;
+}
+
+.marquee {
+  display: inline-block;
+  padding-right: 100%;
+  animation: marquee 12s linear infinite;
+}
+
+.marquee-car-icon {
+  margin-right: 2rem;
+  margin-left: 2rem;
+  vertical-align: middle;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+/* About Page */
+.about-page {
+  margin-top: 128px;
+}
+
+.about-white-card {
+  background-color: #ffffff;
+  box-shadow: 0px 13px 100px 0px #c7c7c740;
+  border-radius: 8px;
+  padding: 16px 16px 0 16px;
+}
+
+.about-card-title {
+  font-size: 2rem;
+  background: linear-gradient(81.31deg, #0c3156 2.26%, #358e8d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* for Firefox */
+  color: transparent; /* fallback */
+}
+
+/* Footer Component */
+
+.footer-content {
+  border-top: 1px solid #d9dbe9;
+  font-size: 16px;
+  color: #6f6c90;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-link-container {
+  font-size: 12px;
+}
+
+.footer-link {
+  color: #0c3156;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 480PX */
+@media screen and (min-width: 376px) {
+  .tapeBanner {
+    top: 1150;
+  }
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 480PX */
+@media screen and (min-width: 480px) {
+  /* GRID CONTAINER */
+  .grid-container {
+    grid-template-columns: auto 24rem auto;
+  }
+
+  .tapeBanner {
+    top: 1100;
+  }
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 768PX */
+@media screen and (min-width: 768px) {
+  .sectionBadge {
+    font-size: 14px;
+  }
+
+  .sectionBadge > div {
+    height: 8px;
+    width: 8px;
+  }
+
+  .statusBadge {
+    font-size: 14px;
+  }
+
+  .statusBadge__dot {
+    height: 8px;
+    width: 8px;
+  }
+
+  /* GRID CONTAINER */
+  .grid-container {
+    grid-template-columns: auto 46rem auto;
+  }
+
+  .grid-main-content-container {
+    justify-items: start;
+    text-align: start;
+  }
+
+  .grid-main-content-container.about-page {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .home-page-section {
+    margin-top: 48px;
+    text-align: start;
+  }
+
+  /* Compnay Info Footer */
+  .company-info-footer-container {
+    padding-top: 32px;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 10%;
+  }
+  .company-info-footer-internal-grid-container {
+    grid-template-columns: auto auto auto auto;
+    margin: 24px 0px;
+    gap: 5%;
+  }
+
+  .footer-content,
+  .footer-link-container {
+    font-size: 16px;
+  }
+
+  .tapeBanner {
+    top: 680;
+  }
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 1024PX */
+@media screen and (min-width: 1024px) {
+  /* GRID CONTAINER */
+  .grid-container {
+    grid-template-columns: auto 58rem auto;
+  }
+
+  .home-page-section {
+    margin-top: 160px;
+    text-align: left;
+  }
+
+  .home-page-section.system-analysis {
+    margin-top: 17rem;
+  }
+
+  .footer-content {
+    flex-direction: row;
+  }
+
+  .footer-content,
+  .footer-link-container {
+    font-size: 18px;
+  }
+
+  .tapeBanner {
+    top: 680;
+  }
+}
+
+/* MEDIA QUERY FOR SCREEN SIZE GREATER THAN 1440PX */
+@media screen and (min-width: 1440px) {
+  /* GRID CONTAINER */
+  .grid-container {
+    grid-template-columns: auto 70rem auto;
+  }
+
+  .tapeBanner {
+    top: 750;
+  }
+}
